@@ -1,0 +1,119 @@
+{
+  "format": "anthos-practice",
+  "format_version": 4,
+  "id": "79a70ba9-14f3-4739-a6da-fbb3ce3d827c",
+  "title": "Natural Mystic",
+  "text": "dickinson_poem-23",
+  "stages": [
+    {
+      "id": "stage-1",
+      "name": "Blasphemy?",
+      "days": null,
+      "steps": [
+        {
+          "id": "step-3",
+          "prose": [
+            "If we look more closely at Dickinson's trinity, we realise she has not just chosen three random nature-words beginning with \"B\".",
+            "Each one has a strong symbolic resonance, echoing the Christian formula."
+          ],
+          "disclose": [
+            {
+              "id": "note-4",
+              "notehead": "l1 Bee",
+              "tags": [],
+              "body": "\"Bee\" is a homophone of \"Be\", God's creative command in Genesis: \"let there be light\" and \"let there be a firmament\". In Exodus, God famously says \"I am that I am\", often interpreted by Christian authors to refer to God as pure or perfect \"Being.\"\n\nFurthermore, is it significant that bees are key drivers of pollination in the spring, helping bring about new life?‌"
+            },
+            {
+              "id": "note-5",
+              "notehead": "l2 Butterfly",
+              "tags": [],
+              "body": "The butterfly has long been an image for the soul. In Ancient Greek, the very word for soul, \"psyche\", could also mean butterfly. \n\nIn Christian writings, the butterfly became a powerful symbol for the resurrected soul, and can be seen here as a symbol for Jesus Christ (\"the son\")."
+            },
+            {
+              "id": "note-6",
+              "notehead": "l3 Breeze",
+              "tags": [],
+              "body": "As an animating but invisible force, the breeze is a natural symbol for the Holy Spirit. The Hebrew for Spirit – \"ruacḥ\" – also means \"wind\". The West wind, or Zephyr, has long been associated with the gentle breeze of springtime."
+            }
+          ],
+          "writing": null,
+          "recall": null,
+          "restore": null
+        },
+        {
+          "id": "step-1",
+          "prose": [
+            "The literary critic Helen Vendler describes this poem as a \"light\" and \"blasphemous\" parody of \"in the name of the Father, and of the Son, and of the Holy Spirit\", the Trinitarian formula used by Christians in various prayers and rituals.",
+            "In one sentence, say whether you agree with Helen Vendler, giving a reason?"
+          ],
+          "disclose": [],
+          "writing": {
+            "target": "whole",
+            "tags": [],
+            "count": "one"
+          },
+          "recall": null,
+          "restore": null
+        },
+        {
+          "id": "step-2",
+          "prose": [
+            "How does does Dickinson make her trinity bind together? Can you think of two–even obvious– ways?"
+          ],
+          "disclose": [
+            {
+              "id": "note-1",
+              "notehead": "l1 Bee && l2 Butterfly && l3 Breeze",
+              "tags": [],
+              "body": "1. The three parts of her trinity are all images drawn from nature. \n\nWe might say they form a \"natural trinity\" echoing the divine trinity of Father, Son, and Holy Spirit."
+            },
+            {
+              "id": "note-2",
+              "notehead": "l1 B && l2 B && l3 B",
+              "tags": [],
+              "body": "2. They all begin with the letter \"B\". The alliteration creates 'a link of sound–Bee, Butterfly, Breeze–to substitute the \"familial\" links of the Trinity.' (Vendler)"
+            },
+            {
+              "id": "note-3",
+              "notehead": "l1 Bee && l2 Butterfly && l3 Breeze",
+              "tags": [],
+              "body": "3. They are all capitalised, as if adding weight to their significance.\n\nMaybe you can think of other ways as well..."
+            }
+          ],
+          "writing": null,
+          "recall": null,
+          "restore": null
+        },
+        {
+          "id": "step-4",
+          "prose": [
+            "The Bee, the Butterfly, and the Breeze form a springtime trinity.",
+            "Is it merely a parody as Vendler suggests, or can we see a nature-based mysticism in Dickinson's playful yet profound poem. Is she parodying religion or sacralising nature?",
+            "In another poem she writes:",
+            "Some keep the Sabbath going to Church -\nI keep it, staying at Home -\nWith a Bobolink for a Chorister -\nAnd an Orchard, for a Dome -",
+            "Reflect on your writing from yesterday..."
+          ],
+          "disclose": [],
+          "writing": null,
+          "recall": {
+            "from": "step",
+            "id": "step-1"
+          },
+          "restore": null
+        },
+        {
+          "id": "step-5",
+          "prose": ["...now give your thoughts again on this prayer-poem..."],
+          "disclose": [],
+          "writing": {
+            "target": "whole",
+            "tags": [],
+            "count": "one"
+          },
+          "recall": null,
+          "restore": null
+        }
+      ]
+    }
+  ]
+}
