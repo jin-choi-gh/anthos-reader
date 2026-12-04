@@ -1,0 +1,761 @@
+{
+  "format": "loom-textual-complex",
+  "format_version": 2,
+  "name": "in-the-name",
+  "metadata": {
+    "title": "In the name of the Bee",
+    "author": "Emily Dickinson",
+    "notes": {
+      "tags": []
+    }
+  },
+  "passages": [
+    {
+      "id": "vp",
+      "blocks": [
+        {
+          "id": "l1",
+          "text": "In the name of the Bee -"
+        },
+        {
+          "id": "l2",
+          "text": "And of the Butterfly -"
+        },
+        {
+          "id": "l3",
+          "text": "And of the Breeze - Amen!"
+        }
+      ]
+    }
+  ],
+  "schemata": {
+    "display": {
+      "kind": "display",
+      "units": [
+        {
+          "id": "vp",
+          "rank": "verse-passage",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            2,
+            25
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "rank": "stanza",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            2,
+            25
+          ],
+          "value": null,
+          "parent": "vp"
+        },
+        {
+          "id": "l1",
+          "rank": "line",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            24
+          ],
+          "value": "0",
+          "parent": "s1"
+        },
+        {
+          "id": "l2",
+          "rank": "line",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            22
+          ],
+          "value": "0",
+          "parent": "s1"
+        },
+        {
+          "id": "l3",
+          "rank": "line",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            2,
+            25
+          ],
+          "value": "0",
+          "parent": "s1"
+        }
+      ]
+    },
+    "word-tokens": {
+      "kind": "word-tokens",
+      "units": [
+        {
+          "id": "l1.w1",
+          "rank": "word",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            2
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l1.w2",
+          "rank": "word",
+          "start": [
+            0,
+            3
+          ],
+          "end": [
+            0,
+            6
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l1.w3",
+          "rank": "word",
+          "start": [
+            0,
+            7
+          ],
+          "end": [
+            0,
+            11
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l1.w4",
+          "rank": "word",
+          "start": [
+            0,
+            12
+          ],
+          "end": [
+            0,
+            14
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l1.w5",
+          "rank": "word",
+          "start": [
+            0,
+            15
+          ],
+          "end": [
+            0,
+            18
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l1.w6",
+          "rank": "word",
+          "start": [
+            0,
+            19
+          ],
+          "end": [
+            0,
+            22
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w1",
+          "rank": "word",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            3
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w2",
+          "rank": "word",
+          "start": [
+            1,
+            4
+          ],
+          "end": [
+            1,
+            6
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w3",
+          "rank": "word",
+          "start": [
+            1,
+            7
+          ],
+          "end": [
+            1,
+            10
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w4",
+          "rank": "word",
+          "start": [
+            1,
+            11
+          ],
+          "end": [
+            1,
+            20
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w1",
+          "rank": "word",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            2,
+            3
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w2",
+          "rank": "word",
+          "start": [
+            2,
+            4
+          ],
+          "end": [
+            2,
+            6
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w3",
+          "rank": "word",
+          "start": [
+            2,
+            7
+          ],
+          "end": [
+            2,
+            10
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w4",
+          "rank": "word",
+          "start": [
+            2,
+            11
+          ],
+          "end": [
+            2,
+            17
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w5",
+          "rank": "word",
+          "start": [
+            2,
+            20
+          ],
+          "end": [
+            2,
+            24
+          ],
+          "value": null,
+          "parent": null
+        }
+      ]
+    }
+  },
+  "atoms": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        0,
+        2
+      ],
+      "text": "In",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w1"
+      }
+    },
+    {
+      "start": [
+        0,
+        2
+      ],
+      "end": [
+        0,
+        3
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l1"
+      }
+    },
+    {
+      "start": [
+        0,
+        3
+      ],
+      "end": [
+        0,
+        6
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w2"
+      }
+    },
+    {
+      "start": [
+        0,
+        6
+      ],
+      "end": [
+        0,
+        7
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l1"
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "end": [
+        0,
+        11
+      ],
+      "text": "name",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w3"
+      }
+    },
+    {
+      "start": [
+        0,
+        11
+      ],
+      "end": [
+        0,
+        12
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l1"
+      }
+    },
+    {
+      "start": [
+        0,
+        12
+      ],
+      "end": [
+        0,
+        14
+      ],
+      "text": "of",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w4"
+      }
+    },
+    {
+      "start": [
+        0,
+        14
+      ],
+      "end": [
+        0,
+        15
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l1"
+      }
+    },
+    {
+      "start": [
+        0,
+        15
+      ],
+      "end": [
+        0,
+        18
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w5"
+      }
+    },
+    {
+      "start": [
+        0,
+        18
+      ],
+      "end": [
+        0,
+        19
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l1"
+      }
+    },
+    {
+      "start": [
+        0,
+        19
+      ],
+      "end": [
+        0,
+        22
+      ],
+      "text": "Bee",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w6"
+      }
+    },
+    {
+      "start": [
+        0,
+        22
+      ],
+      "end": [
+        0,
+        24
+      ],
+      "text": " -",
+      "innermost": {
+        "display": "l1"
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "end": [
+        1,
+        3
+      ],
+      "text": "And",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w1"
+      }
+    },
+    {
+      "start": [
+        1,
+        3
+      ],
+      "end": [
+        1,
+        4
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        1,
+        4
+      ],
+      "end": [
+        1,
+        6
+      ],
+      "text": "of",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w2"
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "end": [
+        1,
+        7
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        1,
+        7
+      ],
+      "end": [
+        1,
+        10
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w3"
+      }
+    },
+    {
+      "start": [
+        1,
+        10
+      ],
+      "end": [
+        1,
+        11
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        1,
+        11
+      ],
+      "end": [
+        1,
+        20
+      ],
+      "text": "Butterfly",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w4"
+      }
+    },
+    {
+      "start": [
+        1,
+        20
+      ],
+      "end": [
+        1,
+        22
+      ],
+      "text": " -",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "end": [
+        2,
+        3
+      ],
+      "text": "And",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w1"
+      }
+    },
+    {
+      "start": [
+        2,
+        3
+      ],
+      "end": [
+        2,
+        4
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l3"
+      }
+    },
+    {
+      "start": [
+        2,
+        4
+      ],
+      "end": [
+        2,
+        6
+      ],
+      "text": "of",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w2"
+      }
+    },
+    {
+      "start": [
+        2,
+        6
+      ],
+      "end": [
+        2,
+        7
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l3"
+      }
+    },
+    {
+      "start": [
+        2,
+        7
+      ],
+      "end": [
+        2,
+        10
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w3"
+      }
+    },
+    {
+      "start": [
+        2,
+        10
+      ],
+      "end": [
+        2,
+        11
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l3"
+      }
+    },
+    {
+      "start": [
+        2,
+        11
+      ],
+      "end": [
+        2,
+        17
+      ],
+      "text": "Breeze",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w4"
+      }
+    },
+    {
+      "start": [
+        2,
+        17
+      ],
+      "end": [
+        2,
+        20
+      ],
+      "text": " - ",
+      "innermost": {
+        "display": "l3"
+      }
+    },
+    {
+      "start": [
+        2,
+        20
+      ],
+      "end": [
+        2,
+        24
+      ],
+      "text": "Amen",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w5"
+      }
+    },
+    {
+      "start": [
+        2,
+        24
+      ],
+      "end": [
+        2,
+        25
+      ],
+      "text": "!",
+      "innermost": {
+        "display": "l3"
+      }
+    }
+  ],
+  "annotations": {}
+}
