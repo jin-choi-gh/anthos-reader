@@ -1,0 +1,93 @@
+{
+  "format": "anthos-practice",
+  "format_version": 4,
+  "id": "0058ed41-482e-4eb3-9d33-c7a81f98a9d3",
+  "title": "Reading Love Sonnets",
+  "text": "barrett-browning_sonnets-from-the-portuguese-01",
+  "stages": [
+    {
+      "id": "stage-1",
+      "name": "Tending the Motions",
+      "days": null,
+      "steps": [
+        {
+          "id": "step-1",
+          "prose": ["Read this love sonnet written by Elizabeth Barrett Browning"],
+          "disclose": [],
+          "writing": null,
+          "recall": null,
+          "restore": null
+        },
+        {
+          "id": "step-2",
+          "prose": ["What is your first impression from reading the sonnet?"],
+          "disclose": [],
+          "writing": {
+            "target": "whole",
+            "tags": [],
+            "count": "one"
+          },
+          "recall": null,
+          "restore": null
+        },
+        {
+          "id": "step-3",
+          "prose": ["Beginning with the past."],
+          "disclose": [
+            {
+              "id": "note-1",
+              "notehead": "l1",
+              "tags": [],
+              "body": "From the beginning, our poet is in the position of remembrance and recollection. She has once 'thought' of 'Theocritus'. Theocritus is a Greek pastoral poet from two millennia ago - pastoral meaning a poetic genre that spoke of the life of the shepherd and rural farmers."
+            },
+            {
+              "id": "note-2",
+              "notehead": "l2",
+              "tags": [],
+              "body": "From within her memory of her old thoughts about an old Greek poet, she remembers how this poet spoke of the 'dear and wished-for years'. Somewhere within that intricate fold of memory and imagination bubbles up the feeling of expectant hope."
+            },
+            {
+              "id": "note-3",
+              "notehead": "l3 ~ l4",
+              "tags": [],
+              "body": "Barret Browning continually wraps us in an enfolding movement. From within the old memory of the old poet's words, the years arise bearing gifts for all mortals. She strengthens our bubbling sense of expectation."
+            },
+            {
+              "id": "note-4",
+              "notehead": "l5 And, ~ l9 me.",
+              "tags": [],
+              "body": "But while our poet was reflecting on the 'antique tongue' of Theocritus, she tells us that she was overtaken by the vision of her own life seeping through her 'tears'. In contrast to the 'dear and wished-for years' of Theocritus stands the 'sad' and 'melancholy years' of her own life."
+            },
+            {
+              "id": "note-5",
+              "notehead": "l9 Straightway ~ l11 hair;",
+              "tags": [],
+              "body": "From her introspections, 'straightway' we are pulled out from the poet's mind and into the domain of her body. From behind the poet is pulled by her hair - a visceral motion."
+            },
+            {
+              "id": "note-6",
+              "notehead": "l12 ~ l14",
+              "tags": [],
+              "body": "From the first, named, \"master\" - Theocritus - we now come to an unnamed masterful 'voice'. This voice demands to be named and the poet first errs, calling it 'Death'. It is not 'Death, but Love.'"
+            }
+          ],
+          "writing": null,
+          "recall": null,
+          "restore": null
+        },
+        {
+          "id": "step-4",
+          "prose": ["How has the step-by-step disclosure of the poem changed your impressions?"],
+          "disclose": [],
+          "writing": {
+            "target": "whole",
+            "tags": [],
+            "count": "one"
+          },
+          "recall": null,
+          "restore": null
+        }
+      ]
+    }
+  ]
+}
