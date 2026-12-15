@@ -1,0 +1,6615 @@
+{
+  "format": "loom-textual-complex",
+  "format_version": 2,
+  "name": "the-tyger",
+  "metadata": {
+    "title": "The Tyger",
+    "author": "William Blake",
+    "notes": {
+      "tags": []
+    }
+  },
+  "passages": [
+    {
+      "id": "vp",
+      "blocks": [
+        {
+          "id": "l1",
+          "text": "Tyger, Tyger, burning bright"
+        },
+        {
+          "id": "l2",
+          "text": "In the forests of the night,"
+        },
+        {
+          "id": "l3",
+          "text": "What immortal hand or eye"
+        },
+        {
+          "id": "l4",
+          "text": "Could frame thy fearful symmetry?"
+        },
+        {
+          "id": "l5",
+          "text": "In what distant deeps or skies"
+        },
+        {
+          "id": "l6",
+          "text": "Burnt the fire of thine eyes?"
+        },
+        {
+          "id": "l7",
+          "text": "On what wings dare he aspire?"
+        },
+        {
+          "id": "l8",
+          "text": "What the hand dare seize the fire?"
+        },
+        {
+          "id": "l9",
+          "text": "And what shoulder, & what art,"
+        },
+        {
+          "id": "l10",
+          "text": "Could twist the sinews of thy heart?"
+        },
+        {
+          "id": "l11",
+          "text": "And when thy heart began to beat,"
+        },
+        {
+          "id": "l12",
+          "text": "What dread hand? & what dread feet?"
+        },
+        {
+          "id": "l13",
+          "text": "What the hammer? what the chain,"
+        },
+        {
+          "id": "l14",
+          "text": "In what furnace was thy brain?"
+        },
+        {
+          "id": "l15",
+          "text": "What the anvil? what dread grasp"
+        },
+        {
+          "id": "l16",
+          "text": "Dare its deadly terrors clasp?"
+        },
+        {
+          "id": "l17",
+          "text": "And when stars threw down their spears"
+        },
+        {
+          "id": "l18",
+          "text": "And water'd heaven with their tears,"
+        },
+        {
+          "id": "l19",
+          "text": "Did he smile his work to see?"
+        },
+        {
+          "id": "l20",
+          "text": "Did he who made the Lamb make thee?"
+        },
+        {
+          "id": "l21",
+          "text": "Tyger, Tyger, burning bright"
+        },
+        {
+          "id": "l22",
+          "text": "In the forests of the night,"
+        },
+        {
+          "id": "l23",
+          "text": "What immortal hand or eye"
+        },
+        {
+          "id": "l24",
+          "text": "Dare frame thy fearful symmetry?"
+        }
+      ]
+    }
+  ],
+  "schemata": {
+    "display": {
+      "kind": "display",
+      "units": [
+        {
+          "id": "vp",
+          "rank": "verse-passage",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            23,
+            32
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "rank": "stanza",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            3,
+            33
+          ],
+          "value": null,
+          "parent": "vp"
+        },
+        {
+          "id": "l1",
+          "rank": "line",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            28
+          ],
+          "value": "0",
+          "parent": "s1"
+        },
+        {
+          "id": "l2",
+          "rank": "line",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            28
+          ],
+          "value": "0",
+          "parent": "s1"
+        },
+        {
+          "id": "l3",
+          "rank": "line",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            2,
+            25
+          ],
+          "value": "0",
+          "parent": "s1"
+        },
+        {
+          "id": "l4",
+          "rank": "line",
+          "start": [
+            3,
+            0
+          ],
+          "end": [
+            3,
+            33
+          ],
+          "value": "0",
+          "parent": "s1"
+        },
+        {
+          "id": "s2",
+          "rank": "stanza",
+          "start": [
+            4,
+            0
+          ],
+          "end": [
+            7,
+            34
+          ],
+          "value": null,
+          "parent": "vp"
+        },
+        {
+          "id": "l5",
+          "rank": "line",
+          "start": [
+            4,
+            0
+          ],
+          "end": [
+            4,
+            30
+          ],
+          "value": "0",
+          "parent": "s2"
+        },
+        {
+          "id": "l6",
+          "rank": "line",
+          "start": [
+            5,
+            0
+          ],
+          "end": [
+            5,
+            29
+          ],
+          "value": "0",
+          "parent": "s2"
+        },
+        {
+          "id": "l7",
+          "rank": "line",
+          "start": [
+            6,
+            0
+          ],
+          "end": [
+            6,
+            29
+          ],
+          "value": "0",
+          "parent": "s2"
+        },
+        {
+          "id": "l8",
+          "rank": "line",
+          "start": [
+            7,
+            0
+          ],
+          "end": [
+            7,
+            34
+          ],
+          "value": "0",
+          "parent": "s2"
+        },
+        {
+          "id": "s3",
+          "rank": "stanza",
+          "start": [
+            8,
+            0
+          ],
+          "end": [
+            11,
+            35
+          ],
+          "value": null,
+          "parent": "vp"
+        },
+        {
+          "id": "l9",
+          "rank": "line",
+          "start": [
+            8,
+            0
+          ],
+          "end": [
+            8,
+            30
+          ],
+          "value": "0",
+          "parent": "s3"
+        },
+        {
+          "id": "l10",
+          "rank": "line",
+          "start": [
+            9,
+            0
+          ],
+          "end": [
+            9,
+            36
+          ],
+          "value": "0",
+          "parent": "s3"
+        },
+        {
+          "id": "l11",
+          "rank": "line",
+          "start": [
+            10,
+            0
+          ],
+          "end": [
+            10,
+            33
+          ],
+          "value": "0",
+          "parent": "s3"
+        },
+        {
+          "id": "l12",
+          "rank": "line",
+          "start": [
+            11,
+            0
+          ],
+          "end": [
+            11,
+            35
+          ],
+          "value": "0",
+          "parent": "s3"
+        },
+        {
+          "id": "s4",
+          "rank": "stanza",
+          "start": [
+            12,
+            0
+          ],
+          "end": [
+            15,
+            30
+          ],
+          "value": null,
+          "parent": "vp"
+        },
+        {
+          "id": "l13",
+          "rank": "line",
+          "start": [
+            12,
+            0
+          ],
+          "end": [
+            12,
+            32
+          ],
+          "value": "0",
+          "parent": "s4"
+        },
+        {
+          "id": "l14",
+          "rank": "line",
+          "start": [
+            13,
+            0
+          ],
+          "end": [
+            13,
+            30
+          ],
+          "value": "0",
+          "parent": "s4"
+        },
+        {
+          "id": "l15",
+          "rank": "line",
+          "start": [
+            14,
+            0
+          ],
+          "end": [
+            14,
+            32
+          ],
+          "value": "0",
+          "parent": "s4"
+        },
+        {
+          "id": "l16",
+          "rank": "line",
+          "start": [
+            15,
+            0
+          ],
+          "end": [
+            15,
+            30
+          ],
+          "value": "0",
+          "parent": "s4"
+        },
+        {
+          "id": "s5",
+          "rank": "stanza",
+          "start": [
+            16,
+            0
+          ],
+          "end": [
+            19,
+            35
+          ],
+          "value": null,
+          "parent": "vp"
+        },
+        {
+          "id": "l17",
+          "rank": "line",
+          "start": [
+            16,
+            0
+          ],
+          "end": [
+            16,
+            38
+          ],
+          "value": "0",
+          "parent": "s5"
+        },
+        {
+          "id": "l18",
+          "rank": "line",
+          "start": [
+            17,
+            0
+          ],
+          "end": [
+            17,
+            36
+          ],
+          "value": "0",
+          "parent": "s5"
+        },
+        {
+          "id": "l19",
+          "rank": "line",
+          "start": [
+            18,
+            0
+          ],
+          "end": [
+            18,
+            29
+          ],
+          "value": "0",
+          "parent": "s5"
+        },
+        {
+          "id": "l20",
+          "rank": "line",
+          "start": [
+            19,
+            0
+          ],
+          "end": [
+            19,
+            35
+          ],
+          "value": "0",
+          "parent": "s5"
+        },
+        {
+          "id": "s6",
+          "rank": "stanza",
+          "start": [
+            20,
+            0
+          ],
+          "end": [
+            23,
+            32
+          ],
+          "value": null,
+          "parent": "vp"
+        },
+        {
+          "id": "l21",
+          "rank": "line",
+          "start": [
+            20,
+            0
+          ],
+          "end": [
+            20,
+            28
+          ],
+          "value": "0",
+          "parent": "s6"
+        },
+        {
+          "id": "l22",
+          "rank": "line",
+          "start": [
+            21,
+            0
+          ],
+          "end": [
+            21,
+            28
+          ],
+          "value": "0",
+          "parent": "s6"
+        },
+        {
+          "id": "l23",
+          "rank": "line",
+          "start": [
+            22,
+            0
+          ],
+          "end": [
+            22,
+            25
+          ],
+          "value": "0",
+          "parent": "s6"
+        },
+        {
+          "id": "l24",
+          "rank": "line",
+          "start": [
+            23,
+            0
+          ],
+          "end": [
+            23,
+            32
+          ],
+          "value": "0",
+          "parent": "s6"
+        }
+      ]
+    },
+    "word-tokens": {
+      "kind": "word-tokens",
+      "units": [
+        {
+          "id": "l1.w1",
+          "rank": "word",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            0,
+            5
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l1.w2",
+          "rank": "word",
+          "start": [
+            0,
+            7
+          ],
+          "end": [
+            0,
+            12
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l1.w3",
+          "rank": "word",
+          "start": [
+            0,
+            14
+          ],
+          "end": [
+            0,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l1.w4",
+          "rank": "word",
+          "start": [
+            0,
+            22
+          ],
+          "end": [
+            0,
+            28
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w1",
+          "rank": "word",
+          "start": [
+            1,
+            0
+          ],
+          "end": [
+            1,
+            2
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w2",
+          "rank": "word",
+          "start": [
+            1,
+            3
+          ],
+          "end": [
+            1,
+            6
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w3",
+          "rank": "word",
+          "start": [
+            1,
+            7
+          ],
+          "end": [
+            1,
+            14
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w4",
+          "rank": "word",
+          "start": [
+            1,
+            15
+          ],
+          "end": [
+            1,
+            17
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w5",
+          "rank": "word",
+          "start": [
+            1,
+            18
+          ],
+          "end": [
+            1,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l2.w6",
+          "rank": "word",
+          "start": [
+            1,
+            22
+          ],
+          "end": [
+            1,
+            27
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w1",
+          "rank": "word",
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            2,
+            4
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w2",
+          "rank": "word",
+          "start": [
+            2,
+            5
+          ],
+          "end": [
+            2,
+            13
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w3",
+          "rank": "word",
+          "start": [
+            2,
+            14
+          ],
+          "end": [
+            2,
+            18
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w4",
+          "rank": "word",
+          "start": [
+            2,
+            19
+          ],
+          "end": [
+            2,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l3.w5",
+          "rank": "word",
+          "start": [
+            2,
+            22
+          ],
+          "end": [
+            2,
+            25
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l4.w1",
+          "rank": "word",
+          "start": [
+            3,
+            0
+          ],
+          "end": [
+            3,
+            5
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l4.w2",
+          "rank": "word",
+          "start": [
+            3,
+            6
+          ],
+          "end": [
+            3,
+            11
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l4.w3",
+          "rank": "word",
+          "start": [
+            3,
+            12
+          ],
+          "end": [
+            3,
+            15
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l4.w4",
+          "rank": "word",
+          "start": [
+            3,
+            16
+          ],
+          "end": [
+            3,
+            23
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l4.w5",
+          "rank": "word",
+          "start": [
+            3,
+            24
+          ],
+          "end": [
+            3,
+            32
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l5.w1",
+          "rank": "word",
+          "start": [
+            4,
+            0
+          ],
+          "end": [
+            4,
+            2
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l5.w2",
+          "rank": "word",
+          "start": [
+            4,
+            3
+          ],
+          "end": [
+            4,
+            7
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l5.w3",
+          "rank": "word",
+          "start": [
+            4,
+            8
+          ],
+          "end": [
+            4,
+            15
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l5.w4",
+          "rank": "word",
+          "start": [
+            4,
+            16
+          ],
+          "end": [
+            4,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l5.w5",
+          "rank": "word",
+          "start": [
+            4,
+            22
+          ],
+          "end": [
+            4,
+            24
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l5.w6",
+          "rank": "word",
+          "start": [
+            4,
+            25
+          ],
+          "end": [
+            4,
+            30
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l6.w1",
+          "rank": "word",
+          "start": [
+            5,
+            0
+          ],
+          "end": [
+            5,
+            5
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l6.w2",
+          "rank": "word",
+          "start": [
+            5,
+            6
+          ],
+          "end": [
+            5,
+            9
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l6.w3",
+          "rank": "word",
+          "start": [
+            5,
+            10
+          ],
+          "end": [
+            5,
+            14
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l6.w4",
+          "rank": "word",
+          "start": [
+            5,
+            15
+          ],
+          "end": [
+            5,
+            17
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l6.w5",
+          "rank": "word",
+          "start": [
+            5,
+            18
+          ],
+          "end": [
+            5,
+            23
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l6.w6",
+          "rank": "word",
+          "start": [
+            5,
+            24
+          ],
+          "end": [
+            5,
+            28
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l7.w1",
+          "rank": "word",
+          "start": [
+            6,
+            0
+          ],
+          "end": [
+            6,
+            2
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l7.w2",
+          "rank": "word",
+          "start": [
+            6,
+            3
+          ],
+          "end": [
+            6,
+            7
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l7.w3",
+          "rank": "word",
+          "start": [
+            6,
+            8
+          ],
+          "end": [
+            6,
+            13
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l7.w4",
+          "rank": "word",
+          "start": [
+            6,
+            14
+          ],
+          "end": [
+            6,
+            18
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l7.w5",
+          "rank": "word",
+          "start": [
+            6,
+            19
+          ],
+          "end": [
+            6,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l7.w6",
+          "rank": "word",
+          "start": [
+            6,
+            22
+          ],
+          "end": [
+            6,
+            28
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l8.w1",
+          "rank": "word",
+          "start": [
+            7,
+            0
+          ],
+          "end": [
+            7,
+            4
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l8.w2",
+          "rank": "word",
+          "start": [
+            7,
+            5
+          ],
+          "end": [
+            7,
+            8
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l8.w3",
+          "rank": "word",
+          "start": [
+            7,
+            9
+          ],
+          "end": [
+            7,
+            13
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l8.w4",
+          "rank": "word",
+          "start": [
+            7,
+            14
+          ],
+          "end": [
+            7,
+            18
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l8.w5",
+          "rank": "word",
+          "start": [
+            7,
+            19
+          ],
+          "end": [
+            7,
+            24
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l8.w6",
+          "rank": "word",
+          "start": [
+            7,
+            25
+          ],
+          "end": [
+            7,
+            28
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l8.w7",
+          "rank": "word",
+          "start": [
+            7,
+            29
+          ],
+          "end": [
+            7,
+            33
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l9.w1",
+          "rank": "word",
+          "start": [
+            8,
+            0
+          ],
+          "end": [
+            8,
+            3
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l9.w2",
+          "rank": "word",
+          "start": [
+            8,
+            4
+          ],
+          "end": [
+            8,
+            8
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l9.w3",
+          "rank": "word",
+          "start": [
+            8,
+            9
+          ],
+          "end": [
+            8,
+            17
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l9.w4",
+          "rank": "word",
+          "start": [
+            8,
+            19
+          ],
+          "end": [
+            8,
+            20
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l9.w5",
+          "rank": "word",
+          "start": [
+            8,
+            21
+          ],
+          "end": [
+            8,
+            25
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l9.w6",
+          "rank": "word",
+          "start": [
+            8,
+            26
+          ],
+          "end": [
+            8,
+            29
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l10.w1",
+          "rank": "word",
+          "start": [
+            9,
+            0
+          ],
+          "end": [
+            9,
+            5
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l10.w2",
+          "rank": "word",
+          "start": [
+            9,
+            6
+          ],
+          "end": [
+            9,
+            11
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l10.w3",
+          "rank": "word",
+          "start": [
+            9,
+            12
+          ],
+          "end": [
+            9,
+            15
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l10.w4",
+          "rank": "word",
+          "start": [
+            9,
+            16
+          ],
+          "end": [
+            9,
+            22
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l10.w5",
+          "rank": "word",
+          "start": [
+            9,
+            23
+          ],
+          "end": [
+            9,
+            25
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l10.w6",
+          "rank": "word",
+          "start": [
+            9,
+            26
+          ],
+          "end": [
+            9,
+            29
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l10.w7",
+          "rank": "word",
+          "start": [
+            9,
+            30
+          ],
+          "end": [
+            9,
+            35
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l11.w1",
+          "rank": "word",
+          "start": [
+            10,
+            0
+          ],
+          "end": [
+            10,
+            3
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l11.w2",
+          "rank": "word",
+          "start": [
+            10,
+            4
+          ],
+          "end": [
+            10,
+            8
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l11.w3",
+          "rank": "word",
+          "start": [
+            10,
+            9
+          ],
+          "end": [
+            10,
+            12
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l11.w4",
+          "rank": "word",
+          "start": [
+            10,
+            13
+          ],
+          "end": [
+            10,
+            18
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l11.w5",
+          "rank": "word",
+          "start": [
+            10,
+            19
+          ],
+          "end": [
+            10,
+            24
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l11.w6",
+          "rank": "word",
+          "start": [
+            10,
+            25
+          ],
+          "end": [
+            10,
+            27
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l11.w7",
+          "rank": "word",
+          "start": [
+            10,
+            28
+          ],
+          "end": [
+            10,
+            32
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l12.w1",
+          "rank": "word",
+          "start": [
+            11,
+            0
+          ],
+          "end": [
+            11,
+            4
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l12.w2",
+          "rank": "word",
+          "start": [
+            11,
+            5
+          ],
+          "end": [
+            11,
+            10
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l12.w3",
+          "rank": "word",
+          "start": [
+            11,
+            11
+          ],
+          "end": [
+            11,
+            15
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l12.w4",
+          "rank": "word",
+          "start": [
+            11,
+            17
+          ],
+          "end": [
+            11,
+            18
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l12.w5",
+          "rank": "word",
+          "start": [
+            11,
+            19
+          ],
+          "end": [
+            11,
+            23
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l12.w6",
+          "rank": "word",
+          "start": [
+            11,
+            24
+          ],
+          "end": [
+            11,
+            29
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l12.w7",
+          "rank": "word",
+          "start": [
+            11,
+            30
+          ],
+          "end": [
+            11,
+            34
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l13.w1",
+          "rank": "word",
+          "start": [
+            12,
+            0
+          ],
+          "end": [
+            12,
+            4
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l13.w2",
+          "rank": "word",
+          "start": [
+            12,
+            5
+          ],
+          "end": [
+            12,
+            8
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l13.w3",
+          "rank": "word",
+          "start": [
+            12,
+            9
+          ],
+          "end": [
+            12,
+            15
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l13.w4",
+          "rank": "word",
+          "start": [
+            12,
+            17
+          ],
+          "end": [
+            12,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l13.w5",
+          "rank": "word",
+          "start": [
+            12,
+            22
+          ],
+          "end": [
+            12,
+            25
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l13.w6",
+          "rank": "word",
+          "start": [
+            12,
+            26
+          ],
+          "end": [
+            12,
+            31
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l14.w1",
+          "rank": "word",
+          "start": [
+            13,
+            0
+          ],
+          "end": [
+            13,
+            2
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l14.w2",
+          "rank": "word",
+          "start": [
+            13,
+            3
+          ],
+          "end": [
+            13,
+            7
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l14.w3",
+          "rank": "word",
+          "start": [
+            13,
+            8
+          ],
+          "end": [
+            13,
+            15
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l14.w4",
+          "rank": "word",
+          "start": [
+            13,
+            16
+          ],
+          "end": [
+            13,
+            19
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l14.w5",
+          "rank": "word",
+          "start": [
+            13,
+            20
+          ],
+          "end": [
+            13,
+            23
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l14.w6",
+          "rank": "word",
+          "start": [
+            13,
+            24
+          ],
+          "end": [
+            13,
+            29
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l15.w1",
+          "rank": "word",
+          "start": [
+            14,
+            0
+          ],
+          "end": [
+            14,
+            4
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l15.w2",
+          "rank": "word",
+          "start": [
+            14,
+            5
+          ],
+          "end": [
+            14,
+            8
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l15.w3",
+          "rank": "word",
+          "start": [
+            14,
+            9
+          ],
+          "end": [
+            14,
+            14
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l15.w4",
+          "rank": "word",
+          "start": [
+            14,
+            16
+          ],
+          "end": [
+            14,
+            20
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l15.w5",
+          "rank": "word",
+          "start": [
+            14,
+            21
+          ],
+          "end": [
+            14,
+            26
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l15.w6",
+          "rank": "word",
+          "start": [
+            14,
+            27
+          ],
+          "end": [
+            14,
+            32
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l16.w1",
+          "rank": "word",
+          "start": [
+            15,
+            0
+          ],
+          "end": [
+            15,
+            4
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l16.w2",
+          "rank": "word",
+          "start": [
+            15,
+            5
+          ],
+          "end": [
+            15,
+            8
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l16.w3",
+          "rank": "word",
+          "start": [
+            15,
+            9
+          ],
+          "end": [
+            15,
+            15
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l16.w4",
+          "rank": "word",
+          "start": [
+            15,
+            16
+          ],
+          "end": [
+            15,
+            23
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l16.w5",
+          "rank": "word",
+          "start": [
+            15,
+            24
+          ],
+          "end": [
+            15,
+            29
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l17.w1",
+          "rank": "word",
+          "start": [
+            16,
+            0
+          ],
+          "end": [
+            16,
+            3
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l17.w2",
+          "rank": "word",
+          "start": [
+            16,
+            4
+          ],
+          "end": [
+            16,
+            8
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l17.w3",
+          "rank": "word",
+          "start": [
+            16,
+            9
+          ],
+          "end": [
+            16,
+            14
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l17.w4",
+          "rank": "word",
+          "start": [
+            16,
+            15
+          ],
+          "end": [
+            16,
+            20
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l17.w5",
+          "rank": "word",
+          "start": [
+            16,
+            21
+          ],
+          "end": [
+            16,
+            25
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l17.w6",
+          "rank": "word",
+          "start": [
+            16,
+            26
+          ],
+          "end": [
+            16,
+            31
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l17.w7",
+          "rank": "word",
+          "start": [
+            16,
+            32
+          ],
+          "end": [
+            16,
+            38
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l18.w1",
+          "rank": "word",
+          "start": [
+            17,
+            0
+          ],
+          "end": [
+            17,
+            3
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l18.w2",
+          "rank": "word",
+          "start": [
+            17,
+            4
+          ],
+          "end": [
+            17,
+            11
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l18.w3",
+          "rank": "word",
+          "start": [
+            17,
+            12
+          ],
+          "end": [
+            17,
+            18
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l18.w4",
+          "rank": "word",
+          "start": [
+            17,
+            19
+          ],
+          "end": [
+            17,
+            23
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l18.w5",
+          "rank": "word",
+          "start": [
+            17,
+            24
+          ],
+          "end": [
+            17,
+            29
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l18.w6",
+          "rank": "word",
+          "start": [
+            17,
+            30
+          ],
+          "end": [
+            17,
+            35
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l19.w1",
+          "rank": "word",
+          "start": [
+            18,
+            0
+          ],
+          "end": [
+            18,
+            3
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l19.w2",
+          "rank": "word",
+          "start": [
+            18,
+            4
+          ],
+          "end": [
+            18,
+            6
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l19.w3",
+          "rank": "word",
+          "start": [
+            18,
+            7
+          ],
+          "end": [
+            18,
+            12
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l19.w4",
+          "rank": "word",
+          "start": [
+            18,
+            13
+          ],
+          "end": [
+            18,
+            16
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l19.w5",
+          "rank": "word",
+          "start": [
+            18,
+            17
+          ],
+          "end": [
+            18,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l19.w6",
+          "rank": "word",
+          "start": [
+            18,
+            22
+          ],
+          "end": [
+            18,
+            24
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l19.w7",
+          "rank": "word",
+          "start": [
+            18,
+            25
+          ],
+          "end": [
+            18,
+            28
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l20.w1",
+          "rank": "word",
+          "start": [
+            19,
+            0
+          ],
+          "end": [
+            19,
+            3
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l20.w2",
+          "rank": "word",
+          "start": [
+            19,
+            4
+          ],
+          "end": [
+            19,
+            6
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l20.w3",
+          "rank": "word",
+          "start": [
+            19,
+            7
+          ],
+          "end": [
+            19,
+            10
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l20.w4",
+          "rank": "word",
+          "start": [
+            19,
+            11
+          ],
+          "end": [
+            19,
+            15
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l20.w5",
+          "rank": "word",
+          "start": [
+            19,
+            16
+          ],
+          "end": [
+            19,
+            19
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l20.w6",
+          "rank": "word",
+          "start": [
+            19,
+            20
+          ],
+          "end": [
+            19,
+            24
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l20.w7",
+          "rank": "word",
+          "start": [
+            19,
+            25
+          ],
+          "end": [
+            19,
+            29
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l20.w8",
+          "rank": "word",
+          "start": [
+            19,
+            30
+          ],
+          "end": [
+            19,
+            34
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l21.w1",
+          "rank": "word",
+          "start": [
+            20,
+            0
+          ],
+          "end": [
+            20,
+            5
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l21.w2",
+          "rank": "word",
+          "start": [
+            20,
+            7
+          ],
+          "end": [
+            20,
+            12
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l21.w3",
+          "rank": "word",
+          "start": [
+            20,
+            14
+          ],
+          "end": [
+            20,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l21.w4",
+          "rank": "word",
+          "start": [
+            20,
+            22
+          ],
+          "end": [
+            20,
+            28
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l22.w1",
+          "rank": "word",
+          "start": [
+            21,
+            0
+          ],
+          "end": [
+            21,
+            2
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l22.w2",
+          "rank": "word",
+          "start": [
+            21,
+            3
+          ],
+          "end": [
+            21,
+            6
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l22.w3",
+          "rank": "word",
+          "start": [
+            21,
+            7
+          ],
+          "end": [
+            21,
+            14
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l22.w4",
+          "rank": "word",
+          "start": [
+            21,
+            15
+          ],
+          "end": [
+            21,
+            17
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l22.w5",
+          "rank": "word",
+          "start": [
+            21,
+            18
+          ],
+          "end": [
+            21,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l22.w6",
+          "rank": "word",
+          "start": [
+            21,
+            22
+          ],
+          "end": [
+            21,
+            27
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l23.w1",
+          "rank": "word",
+          "start": [
+            22,
+            0
+          ],
+          "end": [
+            22,
+            4
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l23.w2",
+          "rank": "word",
+          "start": [
+            22,
+            5
+          ],
+          "end": [
+            22,
+            13
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l23.w3",
+          "rank": "word",
+          "start": [
+            22,
+            14
+          ],
+          "end": [
+            22,
+            18
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l23.w4",
+          "rank": "word",
+          "start": [
+            22,
+            19
+          ],
+          "end": [
+            22,
+            21
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l23.w5",
+          "rank": "word",
+          "start": [
+            22,
+            22
+          ],
+          "end": [
+            22,
+            25
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l24.w1",
+          "rank": "word",
+          "start": [
+            23,
+            0
+          ],
+          "end": [
+            23,
+            4
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l24.w2",
+          "rank": "word",
+          "start": [
+            23,
+            5
+          ],
+          "end": [
+            23,
+            10
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l24.w3",
+          "rank": "word",
+          "start": [
+            23,
+            11
+          ],
+          "end": [
+            23,
+            14
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l24.w4",
+          "rank": "word",
+          "start": [
+            23,
+            15
+          ],
+          "end": [
+            23,
+            22
+          ],
+          "value": null,
+          "parent": null
+        },
+        {
+          "id": "l24.w5",
+          "rank": "word",
+          "start": [
+            23,
+            23
+          ],
+          "end": [
+            23,
+            31
+          ],
+          "value": null,
+          "parent": null
+        }
+      ]
+    }
+  },
+  "atoms": [
+    {
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        0,
+        5
+      ],
+      "text": "Tyger",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w1"
+      }
+    },
+    {
+      "start": [
+        0,
+        5
+      ],
+      "end": [
+        0,
+        7
+      ],
+      "text": ", ",
+      "innermost": {
+        "display": "l1"
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "end": [
+        0,
+        12
+      ],
+      "text": "Tyger",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w2"
+      }
+    },
+    {
+      "start": [
+        0,
+        12
+      ],
+      "end": [
+        0,
+        14
+      ],
+      "text": ", ",
+      "innermost": {
+        "display": "l1"
+      }
+    },
+    {
+      "start": [
+        0,
+        14
+      ],
+      "end": [
+        0,
+        21
+      ],
+      "text": "burning",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w3"
+      }
+    },
+    {
+      "start": [
+        0,
+        21
+      ],
+      "end": [
+        0,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l1"
+      }
+    },
+    {
+      "start": [
+        0,
+        22
+      ],
+      "end": [
+        0,
+        28
+      ],
+      "text": "bright",
+      "innermost": {
+        "display": "l1",
+        "word-tokens": "l1.w4"
+      }
+    },
+    {
+      "start": [
+        1,
+        0
+      ],
+      "end": [
+        1,
+        2
+      ],
+      "text": "In",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w1"
+      }
+    },
+    {
+      "start": [
+        1,
+        2
+      ],
+      "end": [
+        1,
+        3
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        1,
+        3
+      ],
+      "end": [
+        1,
+        6
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w2"
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "end": [
+        1,
+        7
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        1,
+        7
+      ],
+      "end": [
+        1,
+        14
+      ],
+      "text": "forests",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w3"
+      }
+    },
+    {
+      "start": [
+        1,
+        14
+      ],
+      "end": [
+        1,
+        15
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        1,
+        15
+      ],
+      "end": [
+        1,
+        17
+      ],
+      "text": "of",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w4"
+      }
+    },
+    {
+      "start": [
+        1,
+        17
+      ],
+      "end": [
+        1,
+        18
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        1,
+        18
+      ],
+      "end": [
+        1,
+        21
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w5"
+      }
+    },
+    {
+      "start": [
+        1,
+        21
+      ],
+      "end": [
+        1,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        1,
+        22
+      ],
+      "end": [
+        1,
+        27
+      ],
+      "text": "night",
+      "innermost": {
+        "display": "l2",
+        "word-tokens": "l2.w6"
+      }
+    },
+    {
+      "start": [
+        1,
+        27
+      ],
+      "end": [
+        1,
+        28
+      ],
+      "text": ",",
+      "innermost": {
+        "display": "l2"
+      }
+    },
+    {
+      "start": [
+        2,
+        0
+      ],
+      "end": [
+        2,
+        4
+      ],
+      "text": "What",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w1"
+      }
+    },
+    {
+      "start": [
+        2,
+        4
+      ],
+      "end": [
+        2,
+        5
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l3"
+      }
+    },
+    {
+      "start": [
+        2,
+        5
+      ],
+      "end": [
+        2,
+        13
+      ],
+      "text": "immortal",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w2"
+      }
+    },
+    {
+      "start": [
+        2,
+        13
+      ],
+      "end": [
+        2,
+        14
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l3"
+      }
+    },
+    {
+      "start": [
+        2,
+        14
+      ],
+      "end": [
+        2,
+        18
+      ],
+      "text": "hand",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w3"
+      }
+    },
+    {
+      "start": [
+        2,
+        18
+      ],
+      "end": [
+        2,
+        19
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l3"
+      }
+    },
+    {
+      "start": [
+        2,
+        19
+      ],
+      "end": [
+        2,
+        21
+      ],
+      "text": "or",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w4"
+      }
+    },
+    {
+      "start": [
+        2,
+        21
+      ],
+      "end": [
+        2,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l3"
+      }
+    },
+    {
+      "start": [
+        2,
+        22
+      ],
+      "end": [
+        2,
+        25
+      ],
+      "text": "eye",
+      "innermost": {
+        "display": "l3",
+        "word-tokens": "l3.w5"
+      }
+    },
+    {
+      "start": [
+        3,
+        0
+      ],
+      "end": [
+        3,
+        5
+      ],
+      "text": "Could",
+      "innermost": {
+        "display": "l4",
+        "word-tokens": "l4.w1"
+      }
+    },
+    {
+      "start": [
+        3,
+        5
+      ],
+      "end": [
+        3,
+        6
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l4"
+      }
+    },
+    {
+      "start": [
+        3,
+        6
+      ],
+      "end": [
+        3,
+        11
+      ],
+      "text": "frame",
+      "innermost": {
+        "display": "l4",
+        "word-tokens": "l4.w2"
+      }
+    },
+    {
+      "start": [
+        3,
+        11
+      ],
+      "end": [
+        3,
+        12
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l4"
+      }
+    },
+    {
+      "start": [
+        3,
+        12
+      ],
+      "end": [
+        3,
+        15
+      ],
+      "text": "thy",
+      "innermost": {
+        "display": "l4",
+        "word-tokens": "l4.w3"
+      }
+    },
+    {
+      "start": [
+        3,
+        15
+      ],
+      "end": [
+        3,
+        16
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l4"
+      }
+    },
+    {
+      "start": [
+        3,
+        16
+      ],
+      "end": [
+        3,
+        23
+      ],
+      "text": "fearful",
+      "innermost": {
+        "display": "l4",
+        "word-tokens": "l4.w4"
+      }
+    },
+    {
+      "start": [
+        3,
+        23
+      ],
+      "end": [
+        3,
+        24
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l4"
+      }
+    },
+    {
+      "start": [
+        3,
+        24
+      ],
+      "end": [
+        3,
+        32
+      ],
+      "text": "symmetry",
+      "innermost": {
+        "display": "l4",
+        "word-tokens": "l4.w5"
+      }
+    },
+    {
+      "start": [
+        3,
+        32
+      ],
+      "end": [
+        3,
+        33
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l4"
+      }
+    },
+    {
+      "start": [
+        4,
+        0
+      ],
+      "end": [
+        4,
+        2
+      ],
+      "text": "In",
+      "innermost": {
+        "display": "l5",
+        "word-tokens": "l5.w1"
+      }
+    },
+    {
+      "start": [
+        4,
+        2
+      ],
+      "end": [
+        4,
+        3
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l5"
+      }
+    },
+    {
+      "start": [
+        4,
+        3
+      ],
+      "end": [
+        4,
+        7
+      ],
+      "text": "what",
+      "innermost": {
+        "display": "l5",
+        "word-tokens": "l5.w2"
+      }
+    },
+    {
+      "start": [
+        4,
+        7
+      ],
+      "end": [
+        4,
+        8
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l5"
+      }
+    },
+    {
+      "start": [
+        4,
+        8
+      ],
+      "end": [
+        4,
+        15
+      ],
+      "text": "distant",
+      "innermost": {
+        "display": "l5",
+        "word-tokens": "l5.w3"
+      }
+    },
+    {
+      "start": [
+        4,
+        15
+      ],
+      "end": [
+        4,
+        16
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l5"
+      }
+    },
+    {
+      "start": [
+        4,
+        16
+      ],
+      "end": [
+        4,
+        21
+      ],
+      "text": "deeps",
+      "innermost": {
+        "display": "l5",
+        "word-tokens": "l5.w4"
+      }
+    },
+    {
+      "start": [
+        4,
+        21
+      ],
+      "end": [
+        4,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l5"
+      }
+    },
+    {
+      "start": [
+        4,
+        22
+      ],
+      "end": [
+        4,
+        24
+      ],
+      "text": "or",
+      "innermost": {
+        "display": "l5",
+        "word-tokens": "l5.w5"
+      }
+    },
+    {
+      "start": [
+        4,
+        24
+      ],
+      "end": [
+        4,
+        25
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l5"
+      }
+    },
+    {
+      "start": [
+        4,
+        25
+      ],
+      "end": [
+        4,
+        30
+      ],
+      "text": "skies",
+      "innermost": {
+        "display": "l5",
+        "word-tokens": "l5.w6"
+      }
+    },
+    {
+      "start": [
+        5,
+        0
+      ],
+      "end": [
+        5,
+        5
+      ],
+      "text": "Burnt",
+      "innermost": {
+        "display": "l6",
+        "word-tokens": "l6.w1"
+      }
+    },
+    {
+      "start": [
+        5,
+        5
+      ],
+      "end": [
+        5,
+        6
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l6"
+      }
+    },
+    {
+      "start": [
+        5,
+        6
+      ],
+      "end": [
+        5,
+        9
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l6",
+        "word-tokens": "l6.w2"
+      }
+    },
+    {
+      "start": [
+        5,
+        9
+      ],
+      "end": [
+        5,
+        10
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l6"
+      }
+    },
+    {
+      "start": [
+        5,
+        10
+      ],
+      "end": [
+        5,
+        14
+      ],
+      "text": "fire",
+      "innermost": {
+        "display": "l6",
+        "word-tokens": "l6.w3"
+      }
+    },
+    {
+      "start": [
+        5,
+        14
+      ],
+      "end": [
+        5,
+        15
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l6"
+      }
+    },
+    {
+      "start": [
+        5,
+        15
+      ],
+      "end": [
+        5,
+        17
+      ],
+      "text": "of",
+      "innermost": {
+        "display": "l6",
+        "word-tokens": "l6.w4"
+      }
+    },
+    {
+      "start": [
+        5,
+        17
+      ],
+      "end": [
+        5,
+        18
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l6"
+      }
+    },
+    {
+      "start": [
+        5,
+        18
+      ],
+      "end": [
+        5,
+        23
+      ],
+      "text": "thine",
+      "innermost": {
+        "display": "l6",
+        "word-tokens": "l6.w5"
+      }
+    },
+    {
+      "start": [
+        5,
+        23
+      ],
+      "end": [
+        5,
+        24
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l6"
+      }
+    },
+    {
+      "start": [
+        5,
+        24
+      ],
+      "end": [
+        5,
+        28
+      ],
+      "text": "eyes",
+      "innermost": {
+        "display": "l6",
+        "word-tokens": "l6.w6"
+      }
+    },
+    {
+      "start": [
+        5,
+        28
+      ],
+      "end": [
+        5,
+        29
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l6"
+      }
+    },
+    {
+      "start": [
+        6,
+        0
+      ],
+      "end": [
+        6,
+        2
+      ],
+      "text": "On",
+      "innermost": {
+        "display": "l7",
+        "word-tokens": "l7.w1"
+      }
+    },
+    {
+      "start": [
+        6,
+        2
+      ],
+      "end": [
+        6,
+        3
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l7"
+      }
+    },
+    {
+      "start": [
+        6,
+        3
+      ],
+      "end": [
+        6,
+        7
+      ],
+      "text": "what",
+      "innermost": {
+        "display": "l7",
+        "word-tokens": "l7.w2"
+      }
+    },
+    {
+      "start": [
+        6,
+        7
+      ],
+      "end": [
+        6,
+        8
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l7"
+      }
+    },
+    {
+      "start": [
+        6,
+        8
+      ],
+      "end": [
+        6,
+        13
+      ],
+      "text": "wings",
+      "innermost": {
+        "display": "l7",
+        "word-tokens": "l7.w3"
+      }
+    },
+    {
+      "start": [
+        6,
+        13
+      ],
+      "end": [
+        6,
+        14
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l7"
+      }
+    },
+    {
+      "start": [
+        6,
+        14
+      ],
+      "end": [
+        6,
+        18
+      ],
+      "text": "dare",
+      "innermost": {
+        "display": "l7",
+        "word-tokens": "l7.w4"
+      }
+    },
+    {
+      "start": [
+        6,
+        18
+      ],
+      "end": [
+        6,
+        19
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l7"
+      }
+    },
+    {
+      "start": [
+        6,
+        19
+      ],
+      "end": [
+        6,
+        21
+      ],
+      "text": "he",
+      "innermost": {
+        "display": "l7",
+        "word-tokens": "l7.w5"
+      }
+    },
+    {
+      "start": [
+        6,
+        21
+      ],
+      "end": [
+        6,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l7"
+      }
+    },
+    {
+      "start": [
+        6,
+        22
+      ],
+      "end": [
+        6,
+        28
+      ],
+      "text": "aspire",
+      "innermost": {
+        "display": "l7",
+        "word-tokens": "l7.w6"
+      }
+    },
+    {
+      "start": [
+        6,
+        28
+      ],
+      "end": [
+        6,
+        29
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l7"
+      }
+    },
+    {
+      "start": [
+        7,
+        0
+      ],
+      "end": [
+        7,
+        4
+      ],
+      "text": "What",
+      "innermost": {
+        "display": "l8",
+        "word-tokens": "l8.w1"
+      }
+    },
+    {
+      "start": [
+        7,
+        4
+      ],
+      "end": [
+        7,
+        5
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l8"
+      }
+    },
+    {
+      "start": [
+        7,
+        5
+      ],
+      "end": [
+        7,
+        8
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l8",
+        "word-tokens": "l8.w2"
+      }
+    },
+    {
+      "start": [
+        7,
+        8
+      ],
+      "end": [
+        7,
+        9
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l8"
+      }
+    },
+    {
+      "start": [
+        7,
+        9
+      ],
+      "end": [
+        7,
+        13
+      ],
+      "text": "hand",
+      "innermost": {
+        "display": "l8",
+        "word-tokens": "l8.w3"
+      }
+    },
+    {
+      "start": [
+        7,
+        13
+      ],
+      "end": [
+        7,
+        14
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l8"
+      }
+    },
+    {
+      "start": [
+        7,
+        14
+      ],
+      "end": [
+        7,
+        18
+      ],
+      "text": "dare",
+      "innermost": {
+        "display": "l8",
+        "word-tokens": "l8.w4"
+      }
+    },
+    {
+      "start": [
+        7,
+        18
+      ],
+      "end": [
+        7,
+        19
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l8"
+      }
+    },
+    {
+      "start": [
+        7,
+        19
+      ],
+      "end": [
+        7,
+        24
+      ],
+      "text": "seize",
+      "innermost": {
+        "display": "l8",
+        "word-tokens": "l8.w5"
+      }
+    },
+    {
+      "start": [
+        7,
+        24
+      ],
+      "end": [
+        7,
+        25
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l8"
+      }
+    },
+    {
+      "start": [
+        7,
+        25
+      ],
+      "end": [
+        7,
+        28
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l8",
+        "word-tokens": "l8.w6"
+      }
+    },
+    {
+      "start": [
+        7,
+        28
+      ],
+      "end": [
+        7,
+        29
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l8"
+      }
+    },
+    {
+      "start": [
+        7,
+        29
+      ],
+      "end": [
+        7,
+        33
+      ],
+      "text": "fire",
+      "innermost": {
+        "display": "l8",
+        "word-tokens": "l8.w7"
+      }
+    },
+    {
+      "start": [
+        7,
+        33
+      ],
+      "end": [
+        7,
+        34
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l8"
+      }
+    },
+    {
+      "start": [
+        8,
+        0
+      ],
+      "end": [
+        8,
+        3
+      ],
+      "text": "And",
+      "innermost": {
+        "display": "l9",
+        "word-tokens": "l9.w1"
+      }
+    },
+    {
+      "start": [
+        8,
+        3
+      ],
+      "end": [
+        8,
+        4
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l9"
+      }
+    },
+    {
+      "start": [
+        8,
+        4
+      ],
+      "end": [
+        8,
+        8
+      ],
+      "text": "what",
+      "innermost": {
+        "display": "l9",
+        "word-tokens": "l9.w2"
+      }
+    },
+    {
+      "start": [
+        8,
+        8
+      ],
+      "end": [
+        8,
+        9
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l9"
+      }
+    },
+    {
+      "start": [
+        8,
+        9
+      ],
+      "end": [
+        8,
+        17
+      ],
+      "text": "shoulder",
+      "innermost": {
+        "display": "l9",
+        "word-tokens": "l9.w3"
+      }
+    },
+    {
+      "start": [
+        8,
+        17
+      ],
+      "end": [
+        8,
+        19
+      ],
+      "text": ", ",
+      "innermost": {
+        "display": "l9"
+      }
+    },
+    {
+      "start": [
+        8,
+        19
+      ],
+      "end": [
+        8,
+        20
+      ],
+      "text": "&",
+      "innermost": {
+        "display": "l9",
+        "word-tokens": "l9.w4"
+      }
+    },
+    {
+      "start": [
+        8,
+        20
+      ],
+      "end": [
+        8,
+        21
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l9"
+      }
+    },
+    {
+      "start": [
+        8,
+        21
+      ],
+      "end": [
+        8,
+        25
+      ],
+      "text": "what",
+      "innermost": {
+        "display": "l9",
+        "word-tokens": "l9.w5"
+      }
+    },
+    {
+      "start": [
+        8,
+        25
+      ],
+      "end": [
+        8,
+        26
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l9"
+      }
+    },
+    {
+      "start": [
+        8,
+        26
+      ],
+      "end": [
+        8,
+        29
+      ],
+      "text": "art",
+      "innermost": {
+        "display": "l9",
+        "word-tokens": "l9.w6"
+      }
+    },
+    {
+      "start": [
+        8,
+        29
+      ],
+      "end": [
+        8,
+        30
+      ],
+      "text": ",",
+      "innermost": {
+        "display": "l9"
+      }
+    },
+    {
+      "start": [
+        9,
+        0
+      ],
+      "end": [
+        9,
+        5
+      ],
+      "text": "Could",
+      "innermost": {
+        "display": "l10",
+        "word-tokens": "l10.w1"
+      }
+    },
+    {
+      "start": [
+        9,
+        5
+      ],
+      "end": [
+        9,
+        6
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l10"
+      }
+    },
+    {
+      "start": [
+        9,
+        6
+      ],
+      "end": [
+        9,
+        11
+      ],
+      "text": "twist",
+      "innermost": {
+        "display": "l10",
+        "word-tokens": "l10.w2"
+      }
+    },
+    {
+      "start": [
+        9,
+        11
+      ],
+      "end": [
+        9,
+        12
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l10"
+      }
+    },
+    {
+      "start": [
+        9,
+        12
+      ],
+      "end": [
+        9,
+        15
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l10",
+        "word-tokens": "l10.w3"
+      }
+    },
+    {
+      "start": [
+        9,
+        15
+      ],
+      "end": [
+        9,
+        16
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l10"
+      }
+    },
+    {
+      "start": [
+        9,
+        16
+      ],
+      "end": [
+        9,
+        22
+      ],
+      "text": "sinews",
+      "innermost": {
+        "display": "l10",
+        "word-tokens": "l10.w4"
+      }
+    },
+    {
+      "start": [
+        9,
+        22
+      ],
+      "end": [
+        9,
+        23
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l10"
+      }
+    },
+    {
+      "start": [
+        9,
+        23
+      ],
+      "end": [
+        9,
+        25
+      ],
+      "text": "of",
+      "innermost": {
+        "display": "l10",
+        "word-tokens": "l10.w5"
+      }
+    },
+    {
+      "start": [
+        9,
+        25
+      ],
+      "end": [
+        9,
+        26
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l10"
+      }
+    },
+    {
+      "start": [
+        9,
+        26
+      ],
+      "end": [
+        9,
+        29
+      ],
+      "text": "thy",
+      "innermost": {
+        "display": "l10",
+        "word-tokens": "l10.w6"
+      }
+    },
+    {
+      "start": [
+        9,
+        29
+      ],
+      "end": [
+        9,
+        30
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l10"
+      }
+    },
+    {
+      "start": [
+        9,
+        30
+      ],
+      "end": [
+        9,
+        35
+      ],
+      "text": "heart",
+      "innermost": {
+        "display": "l10",
+        "word-tokens": "l10.w7"
+      }
+    },
+    {
+      "start": [
+        9,
+        35
+      ],
+      "end": [
+        9,
+        36
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l10"
+      }
+    },
+    {
+      "start": [
+        10,
+        0
+      ],
+      "end": [
+        10,
+        3
+      ],
+      "text": "And",
+      "innermost": {
+        "display": "l11",
+        "word-tokens": "l11.w1"
+      }
+    },
+    {
+      "start": [
+        10,
+        3
+      ],
+      "end": [
+        10,
+        4
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l11"
+      }
+    },
+    {
+      "start": [
+        10,
+        4
+      ],
+      "end": [
+        10,
+        8
+      ],
+      "text": "when",
+      "innermost": {
+        "display": "l11",
+        "word-tokens": "l11.w2"
+      }
+    },
+    {
+      "start": [
+        10,
+        8
+      ],
+      "end": [
+        10,
+        9
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l11"
+      }
+    },
+    {
+      "start": [
+        10,
+        9
+      ],
+      "end": [
+        10,
+        12
+      ],
+      "text": "thy",
+      "innermost": {
+        "display": "l11",
+        "word-tokens": "l11.w3"
+      }
+    },
+    {
+      "start": [
+        10,
+        12
+      ],
+      "end": [
+        10,
+        13
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l11"
+      }
+    },
+    {
+      "start": [
+        10,
+        13
+      ],
+      "end": [
+        10,
+        18
+      ],
+      "text": "heart",
+      "innermost": {
+        "display": "l11",
+        "word-tokens": "l11.w4"
+      }
+    },
+    {
+      "start": [
+        10,
+        18
+      ],
+      "end": [
+        10,
+        19
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l11"
+      }
+    },
+    {
+      "start": [
+        10,
+        19
+      ],
+      "end": [
+        10,
+        24
+      ],
+      "text": "began",
+      "innermost": {
+        "display": "l11",
+        "word-tokens": "l11.w5"
+      }
+    },
+    {
+      "start": [
+        10,
+        24
+      ],
+      "end": [
+        10,
+        25
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l11"
+      }
+    },
+    {
+      "start": [
+        10,
+        25
+      ],
+      "end": [
+        10,
+        27
+      ],
+      "text": "to",
+      "innermost": {
+        "display": "l11",
+        "word-tokens": "l11.w6"
+      }
+    },
+    {
+      "start": [
+        10,
+        27
+      ],
+      "end": [
+        10,
+        28
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l11"
+      }
+    },
+    {
+      "start": [
+        10,
+        28
+      ],
+      "end": [
+        10,
+        32
+      ],
+      "text": "beat",
+      "innermost": {
+        "display": "l11",
+        "word-tokens": "l11.w7"
+      }
+    },
+    {
+      "start": [
+        10,
+        32
+      ],
+      "end": [
+        10,
+        33
+      ],
+      "text": ",",
+      "innermost": {
+        "display": "l11"
+      }
+    },
+    {
+      "start": [
+        11,
+        0
+      ],
+      "end": [
+        11,
+        4
+      ],
+      "text": "What",
+      "innermost": {
+        "display": "l12",
+        "word-tokens": "l12.w1"
+      }
+    },
+    {
+      "start": [
+        11,
+        4
+      ],
+      "end": [
+        11,
+        5
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l12"
+      }
+    },
+    {
+      "start": [
+        11,
+        5
+      ],
+      "end": [
+        11,
+        10
+      ],
+      "text": "dread",
+      "innermost": {
+        "display": "l12",
+        "word-tokens": "l12.w2"
+      }
+    },
+    {
+      "start": [
+        11,
+        10
+      ],
+      "end": [
+        11,
+        11
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l12"
+      }
+    },
+    {
+      "start": [
+        11,
+        11
+      ],
+      "end": [
+        11,
+        15
+      ],
+      "text": "hand",
+      "innermost": {
+        "display": "l12",
+        "word-tokens": "l12.w3"
+      }
+    },
+    {
+      "start": [
+        11,
+        15
+      ],
+      "end": [
+        11,
+        17
+      ],
+      "text": "? ",
+      "innermost": {
+        "display": "l12"
+      }
+    },
+    {
+      "start": [
+        11,
+        17
+      ],
+      "end": [
+        11,
+        18
+      ],
+      "text": "&",
+      "innermost": {
+        "display": "l12",
+        "word-tokens": "l12.w4"
+      }
+    },
+    {
+      "start": [
+        11,
+        18
+      ],
+      "end": [
+        11,
+        19
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l12"
+      }
+    },
+    {
+      "start": [
+        11,
+        19
+      ],
+      "end": [
+        11,
+        23
+      ],
+      "text": "what",
+      "innermost": {
+        "display": "l12",
+        "word-tokens": "l12.w5"
+      }
+    },
+    {
+      "start": [
+        11,
+        23
+      ],
+      "end": [
+        11,
+        24
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l12"
+      }
+    },
+    {
+      "start": [
+        11,
+        24
+      ],
+      "end": [
+        11,
+        29
+      ],
+      "text": "dread",
+      "innermost": {
+        "display": "l12",
+        "word-tokens": "l12.w6"
+      }
+    },
+    {
+      "start": [
+        11,
+        29
+      ],
+      "end": [
+        11,
+        30
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l12"
+      }
+    },
+    {
+      "start": [
+        11,
+        30
+      ],
+      "end": [
+        11,
+        34
+      ],
+      "text": "feet",
+      "innermost": {
+        "display": "l12",
+        "word-tokens": "l12.w7"
+      }
+    },
+    {
+      "start": [
+        11,
+        34
+      ],
+      "end": [
+        11,
+        35
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l12"
+      }
+    },
+    {
+      "start": [
+        12,
+        0
+      ],
+      "end": [
+        12,
+        4
+      ],
+      "text": "What",
+      "innermost": {
+        "display": "l13",
+        "word-tokens": "l13.w1"
+      }
+    },
+    {
+      "start": [
+        12,
+        4
+      ],
+      "end": [
+        12,
+        5
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l13"
+      }
+    },
+    {
+      "start": [
+        12,
+        5
+      ],
+      "end": [
+        12,
+        8
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l13",
+        "word-tokens": "l13.w2"
+      }
+    },
+    {
+      "start": [
+        12,
+        8
+      ],
+      "end": [
+        12,
+        9
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l13"
+      }
+    },
+    {
+      "start": [
+        12,
+        9
+      ],
+      "end": [
+        12,
+        15
+      ],
+      "text": "hammer",
+      "innermost": {
+        "display": "l13",
+        "word-tokens": "l13.w3"
+      }
+    },
+    {
+      "start": [
+        12,
+        15
+      ],
+      "end": [
+        12,
+        17
+      ],
+      "text": "? ",
+      "innermost": {
+        "display": "l13"
+      }
+    },
+    {
+      "start": [
+        12,
+        17
+      ],
+      "end": [
+        12,
+        21
+      ],
+      "text": "what",
+      "innermost": {
+        "display": "l13",
+        "word-tokens": "l13.w4"
+      }
+    },
+    {
+      "start": [
+        12,
+        21
+      ],
+      "end": [
+        12,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l13"
+      }
+    },
+    {
+      "start": [
+        12,
+        22
+      ],
+      "end": [
+        12,
+        25
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l13",
+        "word-tokens": "l13.w5"
+      }
+    },
+    {
+      "start": [
+        12,
+        25
+      ],
+      "end": [
+        12,
+        26
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l13"
+      }
+    },
+    {
+      "start": [
+        12,
+        26
+      ],
+      "end": [
+        12,
+        31
+      ],
+      "text": "chain",
+      "innermost": {
+        "display": "l13",
+        "word-tokens": "l13.w6"
+      }
+    },
+    {
+      "start": [
+        12,
+        31
+      ],
+      "end": [
+        12,
+        32
+      ],
+      "text": ",",
+      "innermost": {
+        "display": "l13"
+      }
+    },
+    {
+      "start": [
+        13,
+        0
+      ],
+      "end": [
+        13,
+        2
+      ],
+      "text": "In",
+      "innermost": {
+        "display": "l14",
+        "word-tokens": "l14.w1"
+      }
+    },
+    {
+      "start": [
+        13,
+        2
+      ],
+      "end": [
+        13,
+        3
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l14"
+      }
+    },
+    {
+      "start": [
+        13,
+        3
+      ],
+      "end": [
+        13,
+        7
+      ],
+      "text": "what",
+      "innermost": {
+        "display": "l14",
+        "word-tokens": "l14.w2"
+      }
+    },
+    {
+      "start": [
+        13,
+        7
+      ],
+      "end": [
+        13,
+        8
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l14"
+      }
+    },
+    {
+      "start": [
+        13,
+        8
+      ],
+      "end": [
+        13,
+        15
+      ],
+      "text": "furnace",
+      "innermost": {
+        "display": "l14",
+        "word-tokens": "l14.w3"
+      }
+    },
+    {
+      "start": [
+        13,
+        15
+      ],
+      "end": [
+        13,
+        16
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l14"
+      }
+    },
+    {
+      "start": [
+        13,
+        16
+      ],
+      "end": [
+        13,
+        19
+      ],
+      "text": "was",
+      "innermost": {
+        "display": "l14",
+        "word-tokens": "l14.w4"
+      }
+    },
+    {
+      "start": [
+        13,
+        19
+      ],
+      "end": [
+        13,
+        20
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l14"
+      }
+    },
+    {
+      "start": [
+        13,
+        20
+      ],
+      "end": [
+        13,
+        23
+      ],
+      "text": "thy",
+      "innermost": {
+        "display": "l14",
+        "word-tokens": "l14.w5"
+      }
+    },
+    {
+      "start": [
+        13,
+        23
+      ],
+      "end": [
+        13,
+        24
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l14"
+      }
+    },
+    {
+      "start": [
+        13,
+        24
+      ],
+      "end": [
+        13,
+        29
+      ],
+      "text": "brain",
+      "innermost": {
+        "display": "l14",
+        "word-tokens": "l14.w6"
+      }
+    },
+    {
+      "start": [
+        13,
+        29
+      ],
+      "end": [
+        13,
+        30
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l14"
+      }
+    },
+    {
+      "start": [
+        14,
+        0
+      ],
+      "end": [
+        14,
+        4
+      ],
+      "text": "What",
+      "innermost": {
+        "display": "l15",
+        "word-tokens": "l15.w1"
+      }
+    },
+    {
+      "start": [
+        14,
+        4
+      ],
+      "end": [
+        14,
+        5
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l15"
+      }
+    },
+    {
+      "start": [
+        14,
+        5
+      ],
+      "end": [
+        14,
+        8
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l15",
+        "word-tokens": "l15.w2"
+      }
+    },
+    {
+      "start": [
+        14,
+        8
+      ],
+      "end": [
+        14,
+        9
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l15"
+      }
+    },
+    {
+      "start": [
+        14,
+        9
+      ],
+      "end": [
+        14,
+        14
+      ],
+      "text": "anvil",
+      "innermost": {
+        "display": "l15",
+        "word-tokens": "l15.w3"
+      }
+    },
+    {
+      "start": [
+        14,
+        14
+      ],
+      "end": [
+        14,
+        16
+      ],
+      "text": "? ",
+      "innermost": {
+        "display": "l15"
+      }
+    },
+    {
+      "start": [
+        14,
+        16
+      ],
+      "end": [
+        14,
+        20
+      ],
+      "text": "what",
+      "innermost": {
+        "display": "l15",
+        "word-tokens": "l15.w4"
+      }
+    },
+    {
+      "start": [
+        14,
+        20
+      ],
+      "end": [
+        14,
+        21
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l15"
+      }
+    },
+    {
+      "start": [
+        14,
+        21
+      ],
+      "end": [
+        14,
+        26
+      ],
+      "text": "dread",
+      "innermost": {
+        "display": "l15",
+        "word-tokens": "l15.w5"
+      }
+    },
+    {
+      "start": [
+        14,
+        26
+      ],
+      "end": [
+        14,
+        27
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l15"
+      }
+    },
+    {
+      "start": [
+        14,
+        27
+      ],
+      "end": [
+        14,
+        32
+      ],
+      "text": "grasp",
+      "innermost": {
+        "display": "l15",
+        "word-tokens": "l15.w6"
+      }
+    },
+    {
+      "start": [
+        15,
+        0
+      ],
+      "end": [
+        15,
+        4
+      ],
+      "text": "Dare",
+      "innermost": {
+        "display": "l16",
+        "word-tokens": "l16.w1"
+      }
+    },
+    {
+      "start": [
+        15,
+        4
+      ],
+      "end": [
+        15,
+        5
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l16"
+      }
+    },
+    {
+      "start": [
+        15,
+        5
+      ],
+      "end": [
+        15,
+        8
+      ],
+      "text": "its",
+      "innermost": {
+        "display": "l16",
+        "word-tokens": "l16.w2"
+      }
+    },
+    {
+      "start": [
+        15,
+        8
+      ],
+      "end": [
+        15,
+        9
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l16"
+      }
+    },
+    {
+      "start": [
+        15,
+        9
+      ],
+      "end": [
+        15,
+        15
+      ],
+      "text": "deadly",
+      "innermost": {
+        "display": "l16",
+        "word-tokens": "l16.w3"
+      }
+    },
+    {
+      "start": [
+        15,
+        15
+      ],
+      "end": [
+        15,
+        16
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l16"
+      }
+    },
+    {
+      "start": [
+        15,
+        16
+      ],
+      "end": [
+        15,
+        23
+      ],
+      "text": "terrors",
+      "innermost": {
+        "display": "l16",
+        "word-tokens": "l16.w4"
+      }
+    },
+    {
+      "start": [
+        15,
+        23
+      ],
+      "end": [
+        15,
+        24
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l16"
+      }
+    },
+    {
+      "start": [
+        15,
+        24
+      ],
+      "end": [
+        15,
+        29
+      ],
+      "text": "clasp",
+      "innermost": {
+        "display": "l16",
+        "word-tokens": "l16.w5"
+      }
+    },
+    {
+      "start": [
+        15,
+        29
+      ],
+      "end": [
+        15,
+        30
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l16"
+      }
+    },
+    {
+      "start": [
+        16,
+        0
+      ],
+      "end": [
+        16,
+        3
+      ],
+      "text": "And",
+      "innermost": {
+        "display": "l17",
+        "word-tokens": "l17.w1"
+      }
+    },
+    {
+      "start": [
+        16,
+        3
+      ],
+      "end": [
+        16,
+        4
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l17"
+      }
+    },
+    {
+      "start": [
+        16,
+        4
+      ],
+      "end": [
+        16,
+        8
+      ],
+      "text": "when",
+      "innermost": {
+        "display": "l17",
+        "word-tokens": "l17.w2"
+      }
+    },
+    {
+      "start": [
+        16,
+        8
+      ],
+      "end": [
+        16,
+        9
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l17"
+      }
+    },
+    {
+      "start": [
+        16,
+        9
+      ],
+      "end": [
+        16,
+        14
+      ],
+      "text": "stars",
+      "innermost": {
+        "display": "l17",
+        "word-tokens": "l17.w3"
+      }
+    },
+    {
+      "start": [
+        16,
+        14
+      ],
+      "end": [
+        16,
+        15
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l17"
+      }
+    },
+    {
+      "start": [
+        16,
+        15
+      ],
+      "end": [
+        16,
+        20
+      ],
+      "text": "threw",
+      "innermost": {
+        "display": "l17",
+        "word-tokens": "l17.w4"
+      }
+    },
+    {
+      "start": [
+        16,
+        20
+      ],
+      "end": [
+        16,
+        21
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l17"
+      }
+    },
+    {
+      "start": [
+        16,
+        21
+      ],
+      "end": [
+        16,
+        25
+      ],
+      "text": "down",
+      "innermost": {
+        "display": "l17",
+        "word-tokens": "l17.w5"
+      }
+    },
+    {
+      "start": [
+        16,
+        25
+      ],
+      "end": [
+        16,
+        26
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l17"
+      }
+    },
+    {
+      "start": [
+        16,
+        26
+      ],
+      "end": [
+        16,
+        31
+      ],
+      "text": "their",
+      "innermost": {
+        "display": "l17",
+        "word-tokens": "l17.w6"
+      }
+    },
+    {
+      "start": [
+        16,
+        31
+      ],
+      "end": [
+        16,
+        32
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l17"
+      }
+    },
+    {
+      "start": [
+        16,
+        32
+      ],
+      "end": [
+        16,
+        38
+      ],
+      "text": "spears",
+      "innermost": {
+        "display": "l17",
+        "word-tokens": "l17.w7"
+      }
+    },
+    {
+      "start": [
+        17,
+        0
+      ],
+      "end": [
+        17,
+        3
+      ],
+      "text": "And",
+      "innermost": {
+        "display": "l18",
+        "word-tokens": "l18.w1"
+      }
+    },
+    {
+      "start": [
+        17,
+        3
+      ],
+      "end": [
+        17,
+        4
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l18"
+      }
+    },
+    {
+      "start": [
+        17,
+        4
+      ],
+      "end": [
+        17,
+        11
+      ],
+      "text": "water'd",
+      "innermost": {
+        "display": "l18",
+        "word-tokens": "l18.w2"
+      }
+    },
+    {
+      "start": [
+        17,
+        11
+      ],
+      "end": [
+        17,
+        12
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l18"
+      }
+    },
+    {
+      "start": [
+        17,
+        12
+      ],
+      "end": [
+        17,
+        18
+      ],
+      "text": "heaven",
+      "innermost": {
+        "display": "l18",
+        "word-tokens": "l18.w3"
+      }
+    },
+    {
+      "start": [
+        17,
+        18
+      ],
+      "end": [
+        17,
+        19
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l18"
+      }
+    },
+    {
+      "start": [
+        17,
+        19
+      ],
+      "end": [
+        17,
+        23
+      ],
+      "text": "with",
+      "innermost": {
+        "display": "l18",
+        "word-tokens": "l18.w4"
+      }
+    },
+    {
+      "start": [
+        17,
+        23
+      ],
+      "end": [
+        17,
+        24
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l18"
+      }
+    },
+    {
+      "start": [
+        17,
+        24
+      ],
+      "end": [
+        17,
+        29
+      ],
+      "text": "their",
+      "innermost": {
+        "display": "l18",
+        "word-tokens": "l18.w5"
+      }
+    },
+    {
+      "start": [
+        17,
+        29
+      ],
+      "end": [
+        17,
+        30
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l18"
+      }
+    },
+    {
+      "start": [
+        17,
+        30
+      ],
+      "end": [
+        17,
+        35
+      ],
+      "text": "tears",
+      "innermost": {
+        "display": "l18",
+        "word-tokens": "l18.w6"
+      }
+    },
+    {
+      "start": [
+        17,
+        35
+      ],
+      "end": [
+        17,
+        36
+      ],
+      "text": ",",
+      "innermost": {
+        "display": "l18"
+      }
+    },
+    {
+      "start": [
+        18,
+        0
+      ],
+      "end": [
+        18,
+        3
+      ],
+      "text": "Did",
+      "innermost": {
+        "display": "l19",
+        "word-tokens": "l19.w1"
+      }
+    },
+    {
+      "start": [
+        18,
+        3
+      ],
+      "end": [
+        18,
+        4
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l19"
+      }
+    },
+    {
+      "start": [
+        18,
+        4
+      ],
+      "end": [
+        18,
+        6
+      ],
+      "text": "he",
+      "innermost": {
+        "display": "l19",
+        "word-tokens": "l19.w2"
+      }
+    },
+    {
+      "start": [
+        18,
+        6
+      ],
+      "end": [
+        18,
+        7
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l19"
+      }
+    },
+    {
+      "start": [
+        18,
+        7
+      ],
+      "end": [
+        18,
+        12
+      ],
+      "text": "smile",
+      "innermost": {
+        "display": "l19",
+        "word-tokens": "l19.w3"
+      }
+    },
+    {
+      "start": [
+        18,
+        12
+      ],
+      "end": [
+        18,
+        13
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l19"
+      }
+    },
+    {
+      "start": [
+        18,
+        13
+      ],
+      "end": [
+        18,
+        16
+      ],
+      "text": "his",
+      "innermost": {
+        "display": "l19",
+        "word-tokens": "l19.w4"
+      }
+    },
+    {
+      "start": [
+        18,
+        16
+      ],
+      "end": [
+        18,
+        17
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l19"
+      }
+    },
+    {
+      "start": [
+        18,
+        17
+      ],
+      "end": [
+        18,
+        21
+      ],
+      "text": "work",
+      "innermost": {
+        "display": "l19",
+        "word-tokens": "l19.w5"
+      }
+    },
+    {
+      "start": [
+        18,
+        21
+      ],
+      "end": [
+        18,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l19"
+      }
+    },
+    {
+      "start": [
+        18,
+        22
+      ],
+      "end": [
+        18,
+        24
+      ],
+      "text": "to",
+      "innermost": {
+        "display": "l19",
+        "word-tokens": "l19.w6"
+      }
+    },
+    {
+      "start": [
+        18,
+        24
+      ],
+      "end": [
+        18,
+        25
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l19"
+      }
+    },
+    {
+      "start": [
+        18,
+        25
+      ],
+      "end": [
+        18,
+        28
+      ],
+      "text": "see",
+      "innermost": {
+        "display": "l19",
+        "word-tokens": "l19.w7"
+      }
+    },
+    {
+      "start": [
+        18,
+        28
+      ],
+      "end": [
+        18,
+        29
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l19"
+      }
+    },
+    {
+      "start": [
+        19,
+        0
+      ],
+      "end": [
+        19,
+        3
+      ],
+      "text": "Did",
+      "innermost": {
+        "display": "l20",
+        "word-tokens": "l20.w1"
+      }
+    },
+    {
+      "start": [
+        19,
+        3
+      ],
+      "end": [
+        19,
+        4
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l20"
+      }
+    },
+    {
+      "start": [
+        19,
+        4
+      ],
+      "end": [
+        19,
+        6
+      ],
+      "text": "he",
+      "innermost": {
+        "display": "l20",
+        "word-tokens": "l20.w2"
+      }
+    },
+    {
+      "start": [
+        19,
+        6
+      ],
+      "end": [
+        19,
+        7
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l20"
+      }
+    },
+    {
+      "start": [
+        19,
+        7
+      ],
+      "end": [
+        19,
+        10
+      ],
+      "text": "who",
+      "innermost": {
+        "display": "l20",
+        "word-tokens": "l20.w3"
+      }
+    },
+    {
+      "start": [
+        19,
+        10
+      ],
+      "end": [
+        19,
+        11
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l20"
+      }
+    },
+    {
+      "start": [
+        19,
+        11
+      ],
+      "end": [
+        19,
+        15
+      ],
+      "text": "made",
+      "innermost": {
+        "display": "l20",
+        "word-tokens": "l20.w4"
+      }
+    },
+    {
+      "start": [
+        19,
+        15
+      ],
+      "end": [
+        19,
+        16
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l20"
+      }
+    },
+    {
+      "start": [
+        19,
+        16
+      ],
+      "end": [
+        19,
+        19
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l20",
+        "word-tokens": "l20.w5"
+      }
+    },
+    {
+      "start": [
+        19,
+        19
+      ],
+      "end": [
+        19,
+        20
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l20"
+      }
+    },
+    {
+      "start": [
+        19,
+        20
+      ],
+      "end": [
+        19,
+        24
+      ],
+      "text": "Lamb",
+      "innermost": {
+        "display": "l20",
+        "word-tokens": "l20.w6"
+      }
+    },
+    {
+      "start": [
+        19,
+        24
+      ],
+      "end": [
+        19,
+        25
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l20"
+      }
+    },
+    {
+      "start": [
+        19,
+        25
+      ],
+      "end": [
+        19,
+        29
+      ],
+      "text": "make",
+      "innermost": {
+        "display": "l20",
+        "word-tokens": "l20.w7"
+      }
+    },
+    {
+      "start": [
+        19,
+        29
+      ],
+      "end": [
+        19,
+        30
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l20"
+      }
+    },
+    {
+      "start": [
+        19,
+        30
+      ],
+      "end": [
+        19,
+        34
+      ],
+      "text": "thee",
+      "innermost": {
+        "display": "l20",
+        "word-tokens": "l20.w8"
+      }
+    },
+    {
+      "start": [
+        19,
+        34
+      ],
+      "end": [
+        19,
+        35
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l20"
+      }
+    },
+    {
+      "start": [
+        20,
+        0
+      ],
+      "end": [
+        20,
+        5
+      ],
+      "text": "Tyger",
+      "innermost": {
+        "display": "l21",
+        "word-tokens": "l21.w1"
+      }
+    },
+    {
+      "start": [
+        20,
+        5
+      ],
+      "end": [
+        20,
+        7
+      ],
+      "text": ", ",
+      "innermost": {
+        "display": "l21"
+      }
+    },
+    {
+      "start": [
+        20,
+        7
+      ],
+      "end": [
+        20,
+        12
+      ],
+      "text": "Tyger",
+      "innermost": {
+        "display": "l21",
+        "word-tokens": "l21.w2"
+      }
+    },
+    {
+      "start": [
+        20,
+        12
+      ],
+      "end": [
+        20,
+        14
+      ],
+      "text": ", ",
+      "innermost": {
+        "display": "l21"
+      }
+    },
+    {
+      "start": [
+        20,
+        14
+      ],
+      "end": [
+        20,
+        21
+      ],
+      "text": "burning",
+      "innermost": {
+        "display": "l21",
+        "word-tokens": "l21.w3"
+      }
+    },
+    {
+      "start": [
+        20,
+        21
+      ],
+      "end": [
+        20,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l21"
+      }
+    },
+    {
+      "start": [
+        20,
+        22
+      ],
+      "end": [
+        20,
+        28
+      ],
+      "text": "bright",
+      "innermost": {
+        "display": "l21",
+        "word-tokens": "l21.w4"
+      }
+    },
+    {
+      "start": [
+        21,
+        0
+      ],
+      "end": [
+        21,
+        2
+      ],
+      "text": "In",
+      "innermost": {
+        "display": "l22",
+        "word-tokens": "l22.w1"
+      }
+    },
+    {
+      "start": [
+        21,
+        2
+      ],
+      "end": [
+        21,
+        3
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l22"
+      }
+    },
+    {
+      "start": [
+        21,
+        3
+      ],
+      "end": [
+        21,
+        6
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l22",
+        "word-tokens": "l22.w2"
+      }
+    },
+    {
+      "start": [
+        21,
+        6
+      ],
+      "end": [
+        21,
+        7
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l22"
+      }
+    },
+    {
+      "start": [
+        21,
+        7
+      ],
+      "end": [
+        21,
+        14
+      ],
+      "text": "forests",
+      "innermost": {
+        "display": "l22",
+        "word-tokens": "l22.w3"
+      }
+    },
+    {
+      "start": [
+        21,
+        14
+      ],
+      "end": [
+        21,
+        15
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l22"
+      }
+    },
+    {
+      "start": [
+        21,
+        15
+      ],
+      "end": [
+        21,
+        17
+      ],
+      "text": "of",
+      "innermost": {
+        "display": "l22",
+        "word-tokens": "l22.w4"
+      }
+    },
+    {
+      "start": [
+        21,
+        17
+      ],
+      "end": [
+        21,
+        18
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l22"
+      }
+    },
+    {
+      "start": [
+        21,
+        18
+      ],
+      "end": [
+        21,
+        21
+      ],
+      "text": "the",
+      "innermost": {
+        "display": "l22",
+        "word-tokens": "l22.w5"
+      }
+    },
+    {
+      "start": [
+        21,
+        21
+      ],
+      "end": [
+        21,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l22"
+      }
+    },
+    {
+      "start": [
+        21,
+        22
+      ],
+      "end": [
+        21,
+        27
+      ],
+      "text": "night",
+      "innermost": {
+        "display": "l22",
+        "word-tokens": "l22.w6"
+      }
+    },
+    {
+      "start": [
+        21,
+        27
+      ],
+      "end": [
+        21,
+        28
+      ],
+      "text": ",",
+      "innermost": {
+        "display": "l22"
+      }
+    },
+    {
+      "start": [
+        22,
+        0
+      ],
+      "end": [
+        22,
+        4
+      ],
+      "text": "What",
+      "innermost": {
+        "display": "l23",
+        "word-tokens": "l23.w1"
+      }
+    },
+    {
+      "start": [
+        22,
+        4
+      ],
+      "end": [
+        22,
+        5
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l23"
+      }
+    },
+    {
+      "start": [
+        22,
+        5
+      ],
+      "end": [
+        22,
+        13
+      ],
+      "text": "immortal",
+      "innermost": {
+        "display": "l23",
+        "word-tokens": "l23.w2"
+      }
+    },
+    {
+      "start": [
+        22,
+        13
+      ],
+      "end": [
+        22,
+        14
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l23"
+      }
+    },
+    {
+      "start": [
+        22,
+        14
+      ],
+      "end": [
+        22,
+        18
+      ],
+      "text": "hand",
+      "innermost": {
+        "display": "l23",
+        "word-tokens": "l23.w3"
+      }
+    },
+    {
+      "start": [
+        22,
+        18
+      ],
+      "end": [
+        22,
+        19
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l23"
+      }
+    },
+    {
+      "start": [
+        22,
+        19
+      ],
+      "end": [
+        22,
+        21
+      ],
+      "text": "or",
+      "innermost": {
+        "display": "l23",
+        "word-tokens": "l23.w4"
+      }
+    },
+    {
+      "start": [
+        22,
+        21
+      ],
+      "end": [
+        22,
+        22
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l23"
+      }
+    },
+    {
+      "start": [
+        22,
+        22
+      ],
+      "end": [
+        22,
+        25
+      ],
+      "text": "eye",
+      "innermost": {
+        "display": "l23",
+        "word-tokens": "l23.w5"
+      }
+    },
+    {
+      "start": [
+        23,
+        0
+      ],
+      "end": [
+        23,
+        4
+      ],
+      "text": "Dare",
+      "innermost": {
+        "display": "l24",
+        "word-tokens": "l24.w1"
+      }
+    },
+    {
+      "start": [
+        23,
+        4
+      ],
+      "end": [
+        23,
+        5
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l24"
+      }
+    },
+    {
+      "start": [
+        23,
+        5
+      ],
+      "end": [
+        23,
+        10
+      ],
+      "text": "frame",
+      "innermost": {
+        "display": "l24",
+        "word-tokens": "l24.w2"
+      }
+    },
+    {
+      "start": [
+        23,
+        10
+      ],
+      "end": [
+        23,
+        11
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l24"
+      }
+    },
+    {
+      "start": [
+        23,
+        11
+      ],
+      "end": [
+        23,
+        14
+      ],
+      "text": "thy",
+      "innermost": {
+        "display": "l24",
+        "word-tokens": "l24.w3"
+      }
+    },
+    {
+      "start": [
+        23,
+        14
+      ],
+      "end": [
+        23,
+        15
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l24"
+      }
+    },
+    {
+      "start": [
+        23,
+        15
+      ],
+      "end": [
+        23,
+        22
+      ],
+      "text": "fearful",
+      "innermost": {
+        "display": "l24",
+        "word-tokens": "l24.w4"
+      }
+    },
+    {
+      "start": [
+        23,
+        22
+      ],
+      "end": [
+        23,
+        23
+      ],
+      "text": " ",
+      "innermost": {
+        "display": "l24"
+      }
+    },
+    {
+      "start": [
+        23,
+        23
+      ],
+      "end": [
+        23,
+        31
+      ],
+      "text": "symmetry",
+      "innermost": {
+        "display": "l24",
+        "word-tokens": "l24.w5"
+      }
+    },
+    {
+      "start": [
+        23,
+        31
+      ],
+      "end": [
+        23,
+        32
+      ],
+      "text": "?",
+      "innermost": {
+        "display": "l24"
+      }
+    }
+  ],
+  "annotations": {}
+}

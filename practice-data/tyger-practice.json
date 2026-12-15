@@ -1,0 +1,184 @@
+{
+  "format": "anthos-practice",
+  "format_version": 4,
+  "id": "525e5797-9b30-4449-9699-6ce750f7fd8f",
+  "title": "Meeting Blake",
+  "text": "blake-tyger",
+  "stages": [
+    {
+      "id": "stage-1",
+      "name": "First encounter",
+      "days": null,
+      "steps": [
+        {
+          "id": "step-1",
+          "prose": ["Read this poem by Blake on the Tyger - take note of your abiding impression."],
+          "disclose": [],
+          "writing": {
+            "target": "whole",
+            "tags": [],
+            "count": "one"
+          },
+          "recall": null,
+          "restore": null
+        },
+        {
+          "id": "step-2",
+          "prose": ["What is the nature of this encounter?"],
+          "disclose": [
+            {
+              "id": "note-1",
+              "notehead": "l1 ~ l4",
+              "tags": [],
+              "body": "In this first powerful stanza, the poet appears to come across a fearsome beast standing in the 'forests of the night'. It forces the question of what kind of being, what 'immortal hand or eye' could have made such a ferocious creature."
+            },
+            {
+              "id": "note-4",
+              "notehead": "l5 ~ l6",
+              "tags": [],
+              "body": "You might have thought that with the first stanza, the tiger coming out from the 'forests of the night' the poet was face to face with the animal. But with these lines, we come to realise that the tiger is being imagined in some 'distant deeps or skies'."
+            },
+            {
+              "id": "note-2",
+              "notehead": "l9 ~ l12",
+              "tags": [],
+              "body": "As the poet's questioning mounts, we begin  to wonder whether the poet is more interested in the tiger or the tiger's maker. Is the tiger's symmetry fearful for being a reflection of the tiger's own ferocity, or the power of the maker?"
+            },
+            {
+              "id": "note-3",
+              "notehead": "l13 ~ l16",
+              "tags": [],
+              "body": "In this stanza, the images that had previously been linked to nature - the forest, and the beating heart - are replaced by the images of human work and production: the hammer, the furnace, and anvil. Is this really a tiger that any of us would recognise?"
+            },
+            {
+              "id": "note-5",
+              "notehead": "l17 ~ l18",
+              "tags": [],
+              "body": "The stars are like soldiers of this grand maker, throwing down their spears and tearing up as the creation of the tiger nears completion. It adds to the magnificence of the tiger, but also speaks to the maker's great power."
+            },
+            {
+              "id": "note-6",
+              "notehead": "l20",
+              "tags": [],
+              "body": "Perhaps this questions gets to the heart of the mystery. The poet has been mounting up images, natural and workman-like, that speak to the fearful nature of the tiger and its maker. By bringing in the lamb, the poet hints at the often paradoxical and contradictory state of existence. The coexistence of good and evil, the violent and the meek."
+            },
+            {
+              "id": "note-7",
+              "notehead": "l23 ~ l24",
+              "tags": [],
+              "body": "And so the poet leaves his own question unanswered. Does the poem leave a sense of dissatisfaction? Or does it lead to deeper questioning? Has the poem sparked your imagination about this ferocious Tyger or the fearsome power of the Maker?"
+            }
+          ],
+          "writing": null,
+          "recall": null,
+          "restore": null
+        },
+        {
+          "id": "step-3",
+          "prose": [
+            "Has your first opinion changed after the notes that have been disclosed to you?"
+          ],
+          "disclose": [],
+          "writing": null,
+          "recall": {
+            "from": "step",
+            "id": "step-1"
+          },
+          "restore": null
+        },
+        {
+          "id": "step-4",
+          "prose": [
+            "Before we go on to Blake's nascent mythology, try to restore some of the lines of the poem."
+          ],
+          "disclose": [],
+          "writing": null,
+          "recall": null,
+          "restore": {
+            "of": "lines",
+            "gaps": ["l3", "l7", "l12", "l15", "l20"]
+          }
+        },
+        {
+          "id": "step-5",
+          "prose": ["Thinking about Blake's ideas on nature and human creativity."],
+          "disclose": [
+            {
+              "id": "note-8",
+              "notehead": "l1 ~ l24",
+              "tags": [],
+              "body": "In our previous notes, we asked whether the poet's questioning leads to a meditation on the Tyger or on its Maker. Another way to frame this is to ask whether Blake is interested in Nature or Human Creativity."
+            },
+            {
+              "id": "note-9",
+              "notehead": "l3 immortal",
+              "tags": [],
+              "body": "Blake had an ambivalent attitude to nature. He believed that nature itself could not source poetry. Poetry comes from the imagination; it is a human creation. While the Tyger itself is mortal and must die, human creativity is a hint of what is truly immortal in us."
+            },
+            {
+              "id": "note-10",
+              "notehead": "l9 ~ l10 && l13 ~ l14",
+              "tags": [],
+              "body": "The opposition between Nature and Human Creativity within Blake's thinking, then, gives us a background to understand these lines. The awe that Blake evokes concerning the 'fearful symmetry' of the tiger is an awe at the apparently creative power in Nature that mirrors the poetic potential within the human being. In this way, the Tyger is a \"symbol\" that exemplifies the dread productions of the human imagination."
+            },
+            {
+              "id": "note-11",
+              "notehead": "l17 ~ l20",
+              "tags": [],
+              "body": "Nature might give the poet occasions for poetry, but poetry is ultimately sourced from the human being's 'mental fight' as Blake would refer to it in another poem. As the Maker's creative act draws to completion, the martial notes begin to roll - the stars throwing down their spears."
+            },
+            {
+              "id": "note-12",
+              "notehead": "l3 ~ l4 && l23 ~ l24",
+              "tags": [],
+              "body": "In the beginning, the poet questioned the feasibility of the Tyger's coming into being - the poet searched for the Maker capable of such a feat. Now, the poet questions the daring of any such Maker. Even if we have not learnt about the Maker directly, has the poet learnt about what it means to approach such an entity? Has this process made you realise anything?"
+            }
+          ],
+          "writing": null,
+          "recall": null,
+          "restore": null
+        },
+        {
+          "id": "step-6",
+          "prose": ["Restore the words that speak of Nature in the poem."],
+          "disclose": [],
+          "writing": null,
+          "recall": null,
+          "restore": {
+            "of": "words",
+            "gaps": [
+              "l2 forests",
+              "l5 skies",
+              "l7 wings",
+              "l10 sinews",
+              "l11 heart",
+              "l17 stars",
+              "l18 heaven",
+              "l20 Lamb"
+            ]
+          }
+        },
+        {
+          "id": "step-7",
+          "prose": ["Restore the words that speak of Human Creativity in this poem."],
+          "disclose": [],
+          "writing": null,
+          "recall": null,
+          "restore": {
+            "of": "words",
+            "gaps": [
+              "l3 immortal",
+              "l8 seize",
+              "l9 art",
+              "l13 hammer",
+              "l14 furnace",
+              "l15 anvil",
+              "l19 work",
+              "l20 made"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
